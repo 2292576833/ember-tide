@@ -1,0 +1,6 @@
+node_modules/
+__pycache__/
+*.blend1
+source/test.html
+source/assembly.txt
+source/blend-preview.png

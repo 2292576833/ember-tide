@@ -1,0 +1,13 @@
+{
+  "name": "ember-tide",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node packscore.cjs && node build.cjs ../index.html",
+    "test": "node --test test-flight.mjs"
+  },
+  "dependencies": {
+    "esbuild": "0.24.2",
+    "three": "0.171.0"
+  }
+}

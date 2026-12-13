@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#09191f">
+<meta name="description" content="驾驶红隼穿越日蚀、极光与鲸群。用空格或 Shift 冲刺，挑战 45 道光环。">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%230b202a'/%3E%3Cpath d='M3 17h16l12 17-1 5-14-13H9zm58 0H45L33 34l1 5 14-13h7zM11 30h6l11 12-2 1zm42 0h-6L36 42l2 1zm-21-2 3 15-3 8-3-8zM23 17q9-6 18 0l-2 3q-7-5-14 0z' fill='%23ffca75'/%3E%3C/svg%3E">
+<title>烬海 · EMBER TIDE</title>
+<style>/*css*/</style>
+</head>
+<body data-mode="boot">
+<svg width="0" height="0" style="position:fixed" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<symbol id="sunwing" viewBox="0 0 64 36"><g fill="currentColor">
+<path d="M0 3h19l11 16-1 5-14-13H8zm64 0H45L34 19l1 5 14-13h7zM11 15h6l11 12-2 1zm42 0h-6L36 27l2 1zm-21-2 3 15-3 7-3-7z"/>
+<path d="M23 3q9-6 18 0l-2 3q-7-5-14 0z"/></g></symbol>
+<symbol id="chev" viewBox="0 0 32 22"><path fill="currentColor" d="M1 1l9 10-9 10h6l9-10L7 1zm12 0 9 10-9 10h6l9-10-9-10z"/></symbol>
+<symbol id="switch" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M2 8h18l-5-5M22 16H4l5 5"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="volume" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor" stroke-width="1.5"/><path d="M16 8q4 4 0 8M19 5q7 7 0 14" stroke-width="1.8"/></symbol>
+<symbol id="silent" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9z" fill="currentColor"/><path d="M16 9l6 6m0-6-6 6"/></symbol>
+<symbol id="expand" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M3 5l9 2 9-2v14l-9 1-9-1zM12 7v13"/></symbol>
+<symbol id="pauseMark" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14m8-14v14"/></symbol>
+</defs></svg>
+<canvas id="view"></canvas>
+<div id="veil"></div>
+<div id="loading"><svg><use href="#sunwing"/></svg><p id="status">正在载入烬海</p></div>
+<header id="brand"><svg><use href="#sunwing"/></svg><span>第七飞行队</span></header>
+<nav id="controls"><button class="icon" id="cameraKey" title="摄影模式 C" aria-label="摄影模式"><svg><use href="#camera"/></svg></button><button id="mute" class="icon" title="声音 M" aria-label="开关声音"><svg><use id="soundIcon" href="#volume"/></svg></button><button class="icon" id="full" title="全屏 F" aria-label="全屏切换"><svg><use href="#expand"/></svg></button><button id="pauseKey" class="icon" title="暂停 Esc" aria-label="暂停"><svg><use href="#pauseMark"/></svg></button></nav>
+<main id="home">
+<h1 aria-label="烬海">
+<svg class="title" viewBox="0 0 354 154" fill="currentColor" role="img" aria-label="烬海">
+<g transform="translate(22 2) skewX(-8)">
+<!-- 火 -->
+<path d="M17 8L35 2l-2 34 18-18-6 26-13 7-4 27 18 22-14 20-10-27L1 134l-10 11 16-46 8-41zM1 27l11 12-2 29-12-7z"/>
+<!-- 尺 -->
+<path fill-rule="evenodd" d="M48 12L142 4l-6 54-24 2 44 64-26-8-30-48-8-7-27 2-10 43-30 40 15-48zm22 15-3 21 52-5 2-20z"/>
+<path d="M70 77l12-12 35 29-15 12zM58 109l17-8 67 39-43-6z"/>
+<!-- 氵 -->
+<path d="M171 11l8-8 33 13-17 17zM155 48l9-8 32 13-17 16zM149 130l48-54-24 66z"/>
+<!-- 每 -->
+<path d="M228 1l24 2-8 12 74-6-9 18-78 4-29 21 14-25z"/>
+<path fill-rule="evenodd" d="M218 42l87-7-5 36 18-1-8 15-13 1-5 24 15-2-7 15-12 1-4 18-33-3-9-9 26-2 1-4-80 4 13-39-15 1 8-15 12-1zm14 12-6 19 52-2 3-19zm-11 34-7 23 58-2 4-23z"/>
+<path d="M237 58l16-2 13 12-23 2zm-4 35 16-3 16 15-23 1z"/>
+</g></svg>
+<span class="en">EMBER<i></i>TIDE</span></h1>
+<div class="actions"><button class="prime" id="start"><span>即刻起飞</span><svg><use href="#chev"/></svg></button>
+<button id="guide"><svg><use href="#book"/></svg>飞行指南</button></div>
+</main>
+<footer id="record"><button id="route" aria-label="切换航线" title="切换航线 Q"><svg><use href="#switch"/></svg><span id="routeName">日蚀航线</span></button><span class="personal">最高得分 <b id="best">000000</b></span></footer>
+<div id="planeTag"><i></i><strong>KESTREL &nbsp; 07</strong><span id="paint">红隼 &nbsp; / &nbsp; 竞速型</span></div>
+<section id="hud">
+<div id="stage"><span id="stageNo"></span><b id="stageName"></b></div>
+<div id="track"><div><span id="gates"></span><span id="left"></span></div><div class="bar"><i id="progress"></i></div></div>
+<div id="points"><b id="score">000000</b><span id="combo"></span></div>
+<div id="speed"><b id="km"></b><em>KM/H</em><div id="shield"><i></i><i></i><i></i><i></i><i></i></div></div>
+<button id="boost"><div class="bar"><i id="fuel"></i></div><b id="energy"></b><kbd>SPACE / SHIFT</kbd></button>
+<div id="tip"></div><div id="notice"></div><div id="chapter"></div><div id="aim"><i></i></div>
+</section>
+<section id="photo"><span id="photoHint">拖动环绕　滚轮变焦</span><div id="lenses"><button id="farther" title="拉远">−</button><button id="closer" title="拉近">＋</button></div>
+ <button id="save" class="prime"><svg><use href="#camera"/></svg>保存照片</button>
+ <button id="exitPhoto">返回</button></section>
+<div id="modal">
+<article id="help">
+<div class="over">FLIGHT MANUAL</div><h2>飞行指南</h2>
+<p id="mission"></p>
+<dl>
+<dt>操控</dt><dd>用 <b>W A S D</b> 或方向键左右转向、升降。也可按住画面拖动飞行。</dd>
+<dt>穿环</dt><dd>越靠近圆心，得分和充能越高。每连续穿过 5 环，恢复一格护盾。</dd>
+<dt>冲刺</dt><dd>起飞即可按 <b>空格或 Shift</b> 或点右下角冲刺，提速 60%，穿环分数翻倍，可撞碎红晶。能量自动恢复，穿环更快。</dd>
+<dt>避险</dt><dd>平时避开红晶，撞上会失去一格护盾。按 <b>Esc</b> 暂停。按 <b>C</b> 可以拍照。</dd>
+</dl>
+<button id="dismiss" class="prime">返回<svg><use href="#chev"/></svg></button>
+</article>
+<article id="pause"><div class="over">FLIGHT PAUSED</div><h2>飞行暂停</h2>
+<button id="resume" class="prime">继续飞行<svg><use href="#chev"/></svg></button><button id="useCamera" class="text">摄影模式</button><button id="manual" class="text">飞行指南</button><button id="again" class="text">重新起飞</button><button class="text back">返回主界面</button>
+</article>
+<article id="result">
+<div class="over" id="grade"></div><h2 id="ending"></h2><p id="reason"></p>
+<div id="stats"><div>本局得分<b id="endScore"></b></div><div>穿环<b id="endGates"></b></div><div>最长连击<b id="endCombo"></b></div></div>
+<button id="retry" class="prime">再次起飞<svg><use href="#chev"/></svg></button><button class="text back">返回主界面</button>
+</article></div>
+<script>/*game*/</script>
+</body></html>

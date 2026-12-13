@@ -1,0 +1,292 @@
+{
+ "chords": [
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 0,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 4,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 8,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 12,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 16,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 20,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 24,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 28,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 32,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 36,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 40,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 44,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 48,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 52,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 56,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 60,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 64,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 68,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 72,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 76,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 80,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 84,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 88,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 92,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 96,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 100,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 104,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 108,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 112,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 116,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 120,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 124,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 128,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 132,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 136,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 140,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 144,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 148,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 152,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 156,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 160,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 164,
+   "duration": 4
+  },
+  {
+   "root": "Bb3",
+   "type": "add9",
+   "start_beat": 168,
+   "duration": 4
+  },
+  {
+   "root": "F3",
+   "type": "add9",
+   "start_beat": 172,
+   "duration": 4
+  },
+  {
+   "root": "C3",
+   "type": "min9",
+   "start_beat": 176,
+   "duration": 4
+  },
+  {
+   "root": "Eb3",
+   "type": "maj7",
+   "start_beat": 180,
+   "duration": 4
+  },
+  {
+   "root": "D3",
+   "type": "dom7",
+   "start_beat": 184,
+   "duration": 4
+  },
+  {
+   "root": "G3",
+   "type": "min9",
+   "start_beat": 188,
+   "duration": 4
+  }
+ ]
+}

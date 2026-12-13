@@ -1,0 +1,816 @@
+{
+  "name": "终焉潮汐",
+  "bpm": 128,
+  "meter": "4/4",
+  "window_beats": 4,
+  "key": {
+    "root": "G",
+    "mode": "minor"
+  },
+  "form": [
+    {
+      "label": "晨曦",
+      "bars": [
+        1,
+        8
+      ],
+      "function": "establish"
+    },
+    {
+      "label": "追逐",
+      "bars": [
+        9,
+        24
+      ],
+      "function": "develop"
+    },
+    {
+      "label": "逆流",
+      "bars": [
+        25,
+        32
+      ],
+      "function": "contrast"
+    },
+    {
+      "label": "日蚀",
+      "bars": [
+        33,
+        44
+      ],
+      "function": "climax"
+    },
+    {
+      "label": "余烬",
+      "bars": [
+        45,
+        48
+      ],
+      "function": "release"
+    }
+  ],
+  "harmony": [
+    {
+      "bar": 1,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 2,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 3,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 4,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 5,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 6,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 7,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 8,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 9,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 10,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 11,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 12,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 13,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 14,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 15,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 16,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 17,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 18,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 19,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 20,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 21,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 22,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 23,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 24,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 25,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 26,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 27,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 28,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 29,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 30,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 31,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 32,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 33,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 34,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 35,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 36,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 37,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 38,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 39,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 40,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 41,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 42,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 43,
+      "chords": [
+        [
+          "Bb",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 44,
+      "chords": [
+        [
+          "F",
+          "add9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 45,
+      "chords": [
+        [
+          "C",
+          "min9",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 46,
+      "chords": [
+        [
+          "Eb",
+          "maj7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 47,
+      "chords": [
+        [
+          "D",
+          "dom7",
+          4
+        ]
+      ]
+    },
+    {
+      "bar": 48,
+      "chords": [
+        [
+          "G",
+          "min9",
+          4
+        ]
+      ]
+    }
+  ],
+  "cadences": [
+    {
+      "bar": 8,
+      "type": "half"
+    },
+    {
+      "bar": 24,
+      "type": "half"
+    },
+    {
+      "bar": 32,
+      "type": "half"
+    },
+    {
+      "bar": 44,
+      "type": "deceptive"
+    },
+    {
+      "bar": 48,
+      "type": "authentic"
+    }
+  ],
+  "voices": [
+    {
+      "name": "Horizon",
+      "band": [
+        67,
+        82
+      ],
+      "role": "line"
+    },
+    {
+      "name": "Undercurrent",
+      "band": [
+        36,
+        60
+      ],
+      "role": "support"
+    }
+  ],
+  "texture": [
+    {
+      "bars": [
+        1,
+        8
+      ],
+      "figure": "微光和声到切分低音",
+      "density": 9
+    },
+    {
+      "bars": [
+        9,
+        24
+      ],
+      "figure": "八分脉冲与分解",
+      "density": 26
+    },
+    {
+      "bars": [
+        25,
+        32
+      ],
+      "figure": "半拍感铺底与渐强军鼓",
+      "density": 14
+    },
+    {
+      "bars": [
+        33,
+        44
+      ],
+      "figure": "齐奏与交错分解",
+      "density": 36
+    },
+    {
+      "bars": [
+        45,
+        48
+      ],
+      "figure": "复现及延音",
+      "density": 21
+    }
+  ],
+  "phrases": [
+    {
+      "bars": [
+        1,
+        4
+      ],
+      "start": "G4",
+      "goal": "D5",
+      "cadence": "A4",
+      "breath": "3:0"
+    },
+    {
+      "bars": [
+        5,
+        8
+      ],
+      "start": "G4",
+      "goal": "D#5",
+      "cadence": "D5",
+      "breath": "7:0"
+    },
+    {
+      "bars": [
+        9,
+        12
+      ],
+      "start": "G4",
+      "goal": "F5",
+      "cadence": "C5",
+      "breath": "11:0"
+    },
+    {
+      "bars": [
+        13,
+        16
+      ],
+      "start": "G4",
+      "goal": "F5",
+      "cadence": "D5",
+      "breath": "15:0"
+    },
+    {
+      "bars": [
+        17,
+        20
+      ],
+      "start": "D#5",
+      "goal": "G5",
+      "cadence": "D5",
+      "breath": "19:0"
+    },
+    {
+      "bars": [
+        21,
+        24
+      ],
+      "start": "C5",
+      "goal": "G5",
+      "cadence": "A4",
+      "breath": "23:0"
+    },
+    {
+      "bars": [
+        25,
+        28
+      ],
+      "start": "D5",
+      "goal": "F5",
+      "cadence": "A#4",
+      "breath": "27:0"
+    },
+    {
+      "bars": [
+        29,
+        32
+      ],
+      "start": "G4",
+      "goal": "D#5",
+      "cadence": "D5",
+      "breath": "31:0"
+    },
+    {
+      "bars": [
+        33,
+        36
+      ],
+      "start": "G4",
+      "goal": "G5",
+      "cadence": "C5",
+      "breath": "35:0"
+    },
+    {
+      "bars": [
+        37,
+        40
+      ],
+      "start": "G4",
+      "goal": "A5",
+      "cadence": "D5",
+      "breath": "39:0"
+    },
+    {
+      "bars": [
+        41,
+        44
+      ],
+      "start": "G5",
+      "goal": "A#5",
+      "cadence": "F5",
+      "breath": "43:0"
+    },
+    {
+      "bars": [
+        45,
+        48
+      ],
+      "start": "D#5",
+      "goal": "G5",
+      "cadence": "G4",
+      "breath": "47:0"
+    }
+  ],
+  "climax": {
+    "bar": 41,
+    "note": "A#5"
+  },
+  "energy": [
+    {
+      "bars": [
+        1,
+        8
+      ],
+      "level": 0.4
+    },
+    {
+      "bars": [
+        9,
+        24
+      ],
+      "level": 0.82
+    },
+    {
+      "bars": [
+        25,
+        32
+      ],
+      "level": 0.55
+    },
+    {
+      "bars": [
+        33,
+        44
+      ],
+      "level": 1
+    },
+    {
+      "bars": [
+        45,
+        48
+      ],
+      "level": 0.8
+    }
+  ],
+  "motif": {
+    "degrees": [
+      1,
+      5,
+      4
+    ],
+    "appearances": [
+      {
+        "bar": 1,
+        "op": "state"
+      },
+      {
+        "bar": 5,
+        "op": "augment"
+      },
+      {
+        "bar": 9,
+        "op": "head_keep_tail_change"
+      },
+      {
+        "bar": 17,
+        "op": "transpose"
+      },
+      {
+        "bar": 29,
+        "op": "truncate"
+      },
+      {
+        "bar": 33,
+        "op": "head_keep_tail_change"
+      },
+      {
+        "bar": 41,
+        "op": "invert"
+      }
+    ]
+  }
+}
